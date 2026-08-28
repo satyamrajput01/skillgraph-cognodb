@@ -1253,5 +1253,3 @@ Author
 Satyam Rajput
 
 B.Tech — Computer Science / ARVR
-
-SkillGraph was developed as part of the Wexa AI CognoDB take-home assignment.
