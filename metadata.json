@@ -1,0 +1,7 @@
+{
+  "name": "SkillGraph",
+  "description": "Career intelligence knowledge graph connecting skills, projects, technologies, job roles, and companies using CognoDB and openCypher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
