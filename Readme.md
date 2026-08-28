@@ -16,36 +16,6 @@ The application is backed by **CognoDB Cloud** and communicates with it using th
 
 ---
 
-## Table of Contents
-
-- [Overview](#overview)
-- [Why a Graph Database?](#why-a-graph-database)
-- [Key Features](#key-features)
-- [Technology Stack](#technology-stack)
-- [Architecture](#architecture)
-- [Graph Data Model](#graph-data-model)
-- [Node Types](#node-types)
-- [Relationship Types](#relationship-types)
-- [Graph Traversals](#graph-traversals)
-- [Example Graph Questions](#example-graph-questions)
-- [Application Pages](#application-pages)
-- [Cypher Laboratory](#cypher-laboratory)
-- [Project Structure](#project-structure)
-- [CognoDB Setup](#cognodb-setup)
-- [Environment Variables](#environment-variables)
-- [Database Seeding](#database-seeding)
-- [Running the Application](#running-the-application)
-- [Important Cypher Queries](#important-cypher-queries)
-- [API Architecture](#api-architecture)
-- [Error Handling](#error-handling)
-- [Security](#security)
-- [Testing and Verification](#testing-and-verification)
-- [Seed Dataset](#seed-dataset)
-- [Screenshots](#screenshots)
-- [Deployment](#deployment)
-- [Assignment Requirements](#assignment-requirements)
-- [Future Improvements](#future-improvements)
-- [Author](#author)
 
 ---
 
