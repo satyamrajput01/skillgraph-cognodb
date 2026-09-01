@@ -23,7 +23,8 @@ export interface ProjectData {
   name: string;
   description: string;
   difficulty: 'Beginner' | 'Intermediate' | 'Advanced';
- 
+  liveUrl?: string;
+  githubUrl?: string;
 }
 
 export interface TechnologyData {

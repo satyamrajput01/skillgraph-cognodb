@@ -29,7 +29,7 @@ export function Sidebar() {
   ];
 
   return (
-    <aside className="w-64 border-r border-white/5 bg-[#0a0a0a] flex flex-col justify-between shrink-0 h-[calc(100vh-4rem)] sticky top-16 overflow-y-auto">
+    <aside className="hidden lg:flex w-64 border-r border-white/5 bg-[#0a0a0a] flex-col justify-between shrink-0 h-[calc(100vh-4rem)] sticky top-16 overflow-y-auto">
       {/* Navigation Links */}
       <div className="p-4 space-y-1">
         <div className="px-3 py-2 text-[10px] font-mono font-semibold tracking-[0.2em] text-white/30 uppercase">
